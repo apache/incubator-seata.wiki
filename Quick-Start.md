@@ -99,7 +99,7 @@ public class OrderServiceImpl implements OrderService {
 
 ### storage
 
-|property|column|type|key|
+|Property|Column|Type|Key|
 |---|---|---|---|
 |Storage ID|id|int|PK|
 |Commodity Code|commodity_code|string|UK|
@@ -107,7 +107,7 @@ public class OrderServiceImpl implements OrderService {
 
 ### order
 
-|property|column|type|key|
+|Property|Column|Type|Key|
 |---|---|---|---|
 |Order ID|id|int|PK|
 |User ID|user_id|string||
@@ -118,7 +118,7 @@ public class OrderServiceImpl implements OrderService {
 
 ### account
 
-|property|column|type|key|
+|Property|Column|Type|Key|
 |---|---|---|---|
 |Account ID|id|int|PK|
 |User ID|user_id|string|UK|
