@@ -95,35 +95,6 @@ public class OrderServiceImpl implements OrderService {
         return orderDAO.insert(order);
     }
 ```
-## ER
-
-### storage
-
-|Property|Column|Type|Key|
-|---|---|---|---|
-|Storage ID|id|int|PK|
-|Commodity Code|commodity_code|string|UK|
-|Storage Count|count|int||
-
-### order
-
-|Property|Column|Type|Key|
-|---|---|---|---|
-|Order ID|id|int|PK|
-|User ID|user_id|string||
-|Commodity Code|commodity_code|string||
-|Order Count|count|int||
-|Order Money|money|int||
-
-
-### account
-
-|Property|Column|Type|Key|
-|---|---|---|---|
-|Account ID|id|int|PK|
-|User ID|user_id|string|UK|
-|Balance|money|int||
-
 
 ## Distributed Transaction Solution with FESCAR
 
@@ -210,3 +181,4 @@ CREATE TABLE `account_tbl` (
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 ```
+### Step 4: Run example
