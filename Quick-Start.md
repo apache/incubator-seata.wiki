@@ -161,9 +161,10 @@ CREATE TABLE `account_tbl` (
 
 ![undefined](https://cdn.nlark.com/lark/0/2018/png/18862/1545209155589-11ebe02d-72ef-47a4-92f5-36be54fe9b17.png) 
 
-We just need an annotation on business 
+We just need an annotation `@GlobalTransactional` on business method: 
 
 ```java
+
     @GlobalTransactional
     public void purchase(String userId, String commodityCode, int orderCount) {
         ......
