@@ -1,6 +1,12 @@
 # Quick Start
 
 Let's begin with a Microservices example.
+## Start fescar-server
+- download our release package and unzip.
+- cd bin,run startup script 
+  sh fescar-server.sh $port $dirPath
+  example：sh fescar-server.sh /Users/min.ji/Downloads/data/
+  $port is netty-server listen port, $dirPath is an exist path can store transcation operate and restore transcation.
 
 ## Use case
 
