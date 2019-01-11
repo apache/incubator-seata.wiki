@@ -1,12 +1,6 @@
 # Quick Start
 
 Let's begin with a Microservices example.
-## Start fescar-server
-- download our release package and unzip.
-- cd bin,run startup script   
-  sh fescar-server.sh $port $dirPath   
-  example：sh fescar-server.sh /Users/min.ji/Downloads/data/   
-  $port is netty-server listen port, $dirPath is an exist path can store transcation operate and restore transcation.
 
 ## Use case
 
@@ -187,6 +181,23 @@ CREATE TABLE `account_tbl` (
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 ```
-### Step 4: Run example
+### Step 4: Start Server
 
-TBD
+- Download server package from <https://github.com/alibaba/fescar/releases>, unzip it.
+
+```shell
+sh fescar-server.sh $LISTEN_PORT $PATH_FOR_PERSISTENT_DATA
+
+e.g.
+
+sh fescar-server.sh 8091 /home/admin/fescar/data/
+```
+
+### Step 5: Run example
+
+- Start AccountService
+- Start StorageService
+- Start OrderService
+- Run BusinessService for demo test
+
+TBD: scripts for run demo applications
