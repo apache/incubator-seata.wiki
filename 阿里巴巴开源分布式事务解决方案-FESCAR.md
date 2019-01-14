@@ -12,7 +12,7 @@ Fescar 是 **阿里巴巴** 开源的 **分布式事务**中间件，以 **高�
 
 ![Microservices architecture](https://upload-images.jianshu.io/upload_images/4420767-e1982baac66726b5.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
-此时，每一个服务内部的数据一致性仍有本地事务来保证。而整个业务层面的全局数据一致性要如何保障呢？这就是微服务架构下面临的，典型的分布式事务需求：我们需要一个分布式事务的解决方案保障业务全局的数据一致性。
+此时，每一个服务内部的数据一致性仍由本地事务来保证。而整个业务层面的全局数据一致性要如何保障呢？这就是微服务架构下面临的，典型的分布式事务需求：我们需要一个分布式事务的解决方案保障业务全局的数据一致性。
 
 ![Fescar Solution](https://upload-images.jianshu.io/upload_images/4420767-2525b9e4b6bc21c6.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
