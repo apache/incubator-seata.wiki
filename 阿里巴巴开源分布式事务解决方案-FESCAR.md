@@ -22,7 +22,7 @@ Fescar 是 **阿里巴巴** 开源的 **分布式事务**中间件，以 **高�
 
 2014 年，阿里中间件团队发布 **TXC（Taobao Transaction Constructor）**，为集团内应用提供分布式事务服务。
 
-2016 年，TXC 经过产品化改造，以 **GTS（Global Transaction Service）**的身份登陆阿里云，成为当时业界唯一一款云上分布式事务产品，在阿云里的公有云、专有云解决方案中，开始服务于众多外部客户。
+2016 年，TXC 经过产品化改造，以 **GTS（Global Transaction Service）** 的身份登陆阿里云，成为当时业界唯一一款云上分布式事务产品，在阿云里的公有云、专有云解决方案中，开始服务于众多外部客户。
 
 2019 年起，基于 TXC 和 GTS 的技术积累，阿里中间件团队发起了开源项目 **Fescar（Fast & EaSy Commit And Rollback, FESCAR）**，和社区一起建设这个分布式事务解决方案。
 
