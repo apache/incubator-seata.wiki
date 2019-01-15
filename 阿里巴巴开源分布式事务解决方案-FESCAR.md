@@ -236,7 +236,8 @@ MT 模式一方面是 AT 模式的补充。另外，更重要的价值在于，�
 
 回到我们设计的初衷：一个理想的分布式事务解决方案是不应该侵入业务的。MT 模式是在 AT 模式暂时不能完全覆盖所有场景的情况下，一个比较自然的补充方案。我们希望通过 AT 模式的不断演进增强，逐步扩大所支持的场景，MT 模式逐步收敛。未来，我们会纳入对 XA 的原生支持，用 XA 这种无侵入的方式来覆盖 AT 模式无法触达的场景。
 
-![Roadmap of transaction mode](https://upload-images.jianshu.io/upload_images/4420767-70462cd309e10f5a.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![Roadmap of Transaction Mode](https://upload-images.jianshu.io/upload_images/4420767-56c21f500c3b40b6.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
 
 
 # 5. 扩展点
