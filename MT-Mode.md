@@ -5,6 +5,8 @@
 - 一阶段 prepare 行为
 - 二阶段 commit 或 rollback 行为
 
+![Overview of a global transaction](https://upload-images.jianshu.io/upload_images/4420767-e48f0284a037d1df.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
 根据两阶段行为模式的不同，我们将分支事务划分为 **Automatic (Branch) Transaction Mode** 和 **Manual (Branch) Transaction Mode**.
 
 AT 模式（[参考链接 TBD]()）基于 **支持本地 ACID 事务** 的 **关系型数据库**：
@@ -20,3 +22,5 @@ AT 模式（[参考链接 TBD]()）基于 **支持本地 ACID 事务** 的 **关
 - 二阶段 rollback 行为：调用 **自定义** 的 rollback 逻辑。
 
 所谓 MT 模式，是指支持把 **自定义** 的分支事务纳入到全局事务的管理中。
+
+
