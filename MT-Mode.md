@@ -16,4 +16,5 @@ AT 模式（[参考链接 TBD]()）基于 **支持本地 ACID 事务** 的 **关
 相应的，MT 模式，不依赖于底层数据资源的事务支持：
 
 - 一阶段 prepare 行为：调用 **自定义** 的 prepare 逻辑。
-- 二阶段 commit 或 rollback 行为：调用 **自定义** 的 commit 或 rollback 逻辑。
+- 二阶段 commit 行为：调用 **自定义** 的 commit 逻辑。
+- 二阶段 rollback 行为：调用 **自定义** 的 rollback 逻辑。
