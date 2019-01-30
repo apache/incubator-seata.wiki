@@ -195,6 +195,8 @@ sh fescar-server.sh 8091 /home/admin/fescar/data/
 
 ### Step 5: Run example
 
+Go to samples repo: [Fescar-samples](https://github.com/fescar-group/fescar-samples)
+
 - Start AccountService
 - Start StorageService
 - Start OrderService
