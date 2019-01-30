@@ -19,3 +19,5 @@
   - [非关系型数据库资源的事务支持]()
 * 第三方文章
   - [Fescar 锁设计和隔离级别的理解](https://www.jianshu.com/p/4cb127b737cf)
+  - [Demo 快速上手指南](https://blog.csdn.net/ASzhiwei/article/details/86648347)
+  - [Spring Boot 集成指南](http://www.cnblogs.com/DKSL/p/fescar.html)
