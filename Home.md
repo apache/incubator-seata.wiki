@@ -19,3 +19,5 @@
   - [Non-transactional Resources Supports]()
 * 3rd-party Articles
   - [Understanding of Fescar Isolation](https://www.jianshu.com/p/4cb127b737cf)
+  - [Demo Guide](https://blog.csdn.net/ASzhiwei/article/details/86648347)
+  - [Spring Boot Guide](http://www.cnblogs.com/DKSL/p/fescar.html)
