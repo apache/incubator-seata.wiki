@@ -93,7 +93,7 @@ select id, name, since from product where name = 'TXC';
 ```sql
 select id, name, since from product where id = 1`;
 ```
-得到前镜像：
+得到后镜像：
 
 |id|name|since|
 |---|---|---|
