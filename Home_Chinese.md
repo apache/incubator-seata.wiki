@@ -3,7 +3,7 @@
 * [概览](https://github.com/alibaba/fescar/wiki/%E6%A6%82%E8%A7%88)
 * 用户指南
   - [快速开始](https://github.com/alibaba/fescar/wiki/Quick-Start)
-  - [API 指南]()
+  - [API 指南](https://github.com/alibaba/fescar/wiki/API-Guide)
   - [部署指南]()
   - [运维指南]()
   - [参数配置说明]()
