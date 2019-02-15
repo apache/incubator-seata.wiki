@@ -21,3 +21,4 @@
   - [Understanding of Fescar Isolation](https://www.jianshu.com/p/4cb127b737cf)
   - [Demo Guide](https://blog.csdn.net/ASzhiwei/article/details/86648347)
   - [Spring Boot Guide](http://www.cnblogs.com/DKSL/p/fescar.html)
+  - [Insight RM Source Code](https://mp.weixin.qq.com/s/EzmZ-DAi-hxJhRkFvFhlJQ)
