@@ -3,7 +3,7 @@
 * [Overview](https://github.com/alibaba/fescar/wiki/Overview)
 * User Guide
   - [Quick Start](https://github.com/alibaba/fescar/wiki/Quick-Start)
-  - [API Guide](https://github.com/alibaba/fescar/wiki/API-Guide)
+  - [API Guide](https://github.com/fescar-group/fescar-awesome/blob/master/wiki/zh-cn/API-Guide.md)
   - [Deployment Guide](https://github.com/alibaba/fescar/wiki/Deployment-Guide)
   - [Ops Guide](https://github.com/alibaba/fescar/wiki/Ops-Guide)
   - [Configurations](https://github.com/alibaba/fescar/wiki/Configurations)
@@ -14,7 +14,7 @@
   - [XA Mode](https://github.com/alibaba/fescar/wiki/XA-Mode)
   - [Config & Service Discovery](https://github.com/alibaba/fescar/wiki/Config-&-Service-Discovery)
   - [HA Cluster](https://github.com/alibaba/fescar/wiki/HA-Cluster)
-  - [Microservices Framework Supports](https://github.com/alibaba/fescar/wiki/Microservices-Framework-Supports)
+  - [Microservices Framework Supports](https://github.com/fescar-group/fescar-awesome/blob/master/wiki/zh-cn/Microservices-Framework-Supports.md)
   - [Databases Supports](https://github.com/alibaba/fescar/wiki/Databases-Supports)
   - [Non-transactional Resources Supports](https://github.com/alibaba/fescar/wiki/Non-transactional-Resources-Supports)
 * 3rd-party Articles
