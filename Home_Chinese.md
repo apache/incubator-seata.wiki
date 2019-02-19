@@ -22,3 +22,4 @@
   - [Demo 快速上手指南](https://blog.csdn.net/ASzhiwei/article/details/86648347)
   - [Spring Boot 集成指南](http://www.cnblogs.com/DKSL/p/fescar.html)
   - [RM 模块源码解读](https://mp.weixin.qq.com/s/EzmZ-DAi-hxJhRkFvFhlJQ)
+  - [Fescar分布式事务实现原理解析探秘](https://my.oschina.net/keking/blog/3011509)
