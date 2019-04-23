@@ -187,11 +187,11 @@ CREATE TABLE `account_tbl` (
 - Download server package from <https://github.com/seata/seata/releases>, unzip it.
 
 ```shell
-sh seata-server.sh $LISTEN_PORT $PATH_FOR_PERSISTENT_DATA
+sh seata-server.sh $LISTEN_PORT $STORE_MODE
 
 e.g.
 
-sh seata-server.sh 8091 /home/admin/seata/data/
+sh seata-server.sh 8091 file
 ```
 
 ### Step 5: Run example
