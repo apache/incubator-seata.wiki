@@ -96,7 +96,7 @@ public class OrderServiceImpl implements OrderService {
     }
 ```
 
-## Distributed Transaction Solution with FESCAR
+## Distributed Transaction Solution with SEATA
 
 ![undefined](https://cdn.nlark.com/lark/0/2018/png/18862/1545209155589-11ebe02d-72ef-47a4-92f5-36be54fe9b17.png) 
 
@@ -110,7 +110,7 @@ We just need an annotation `@GlobalTransactional` on business method:
     }
 ```
 
-## Example powered by Dubbo + FESCAR
+## Example powered by Dubbo + SEATA
 
 ### Step 1: Setup database
 
@@ -131,7 +131,7 @@ dubbo-storage-service.xml
 ```
 ### Step 2: Create UNDO_LOG table
 
-`UNDO_LOG` table is required by FESCAR AT mode.
+`UNDO_LOG` table is required by SEATA AT mode.
 
 ```sql
 -- 注意此处0.3.0+ 增加唯一索引 ux_undo_log
@@ -184,23 +184,23 @@ CREATE TABLE `account_tbl` (
 ```
 ### Step 4: Start Server
 
-- Download server package from <https://github.com/alibaba/fescar/releases>, unzip it.
+- Download server package from <https://github.com/seata/seata/releases>, unzip it.
 
 ```shell
-sh fescar-server.sh $LISTEN_PORT $PATH_FOR_PERSISTENT_DATA
+sh seata-server.sh $LISTEN_PORT $PATH_FOR_PERSISTENT_DATA
 
 e.g.
 
-sh fescar-server.sh 8091 /home/admin/fescar/data/
+sh seata-server.sh 8091 /home/admin/seata/data/
 ```
 
 ### Step 5: Run example
 
-Go to samples repo: [Fescar-samples](https://github.com/fescar-group/fescar-samples)
+Go to samples repo: [seata-samples](https://github.com/seata/seata-samples)
 
-- Start AccountService
-- Start StorageService
-- Start OrderService
-- Run BusinessService for demo test
+- Start DubboAccountServiceStarter
+- Start DubboStorageServiceStarter
+- Start DubboOrderServiceStarter
+- Run DubboBusinessTester for demo test
 
 TBD: scripts for run demo applications
