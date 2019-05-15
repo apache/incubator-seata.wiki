@@ -43,15 +43,15 @@ tx1 二阶段全局提交，释放 **全局锁** 。tx2 拿到 **全局锁** 提
 
 # 读隔离
 
-在数据库本地事务隔离级别 **读已提交（Read Committed）** 或以上的基础上，Fescar（AT 模式）的默认全局隔离级别是 **读未提交（Read Uncommitted）** 。
+在数据库本地事务隔离级别 **读已提交（Read Committed）** 或以上的基础上，Seata（AT 模式）的默认全局隔离级别是 **读未提交（Read Uncommitted）** 。
 
-如果应用在特定场景下，必需要求全局的 **读已提交** ，目前 Fescar 的方式是通过 SELECT FOR UPDATE 语句的代理。
+如果应用在特定场景下，必需要求全局的 **读已提交** ，目前 Seata 的方式是通过 SELECT FOR UPDATE 语句的代理。
 
 ![Read Isolation: SELECT FOR UPDATE](https://upload-images.jianshu.io/upload_images/4420767-6236f075d02c5e34.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 SELECT FOR UPDATE 语句的执行会申请 **全局锁** ，如果 **全局锁** 被其他事务持有，则释放本地锁（回滚 SELECT FOR UPDATE 语句的本地执行）并重试。这个过程中，查询是被 block 住的，直到 **全局锁** 拿到，即读取的相关数据是 **已提交** 的，才返回。
 
-出于总体性能上的考虑，Fescar 目前的方案并没有对所有 SELECT 语句都进行代理，仅针对 FOR UPDATE 的 SELECT 语句。
+出于总体性能上的考虑，Seata 目前的方案并没有对所有 SELECT 语句都进行代理，仅针对 FOR UPDATE 的 SELECT 语句。
 
 # 工作机制
 
