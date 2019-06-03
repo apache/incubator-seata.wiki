@@ -7,6 +7,7 @@
   - [Deployment Guide](https://github.com/alibaba/fescar/wiki/Deployment-Guide)
   - [Ops Guide](https://github.com/alibaba/fescar/wiki/Ops-Guide)
   - [Configurations](https://github.com/alibaba/fescar/wiki/Configurations)
+  - [Multi-configuration Isolation](https://github.com/seata/seata/wiki/Multi-configuration-Isolation)
 * Principle and Design
   - [Transaction Protocol](https://github.com/alibaba/fescar/wiki/Transaction-Protocol)
   - [AT Mode](https://github.com/fescar-group/fescar-awesome/blob/master/wiki/en-us/Fescar-AT.md)
