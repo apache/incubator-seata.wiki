@@ -35,5 +35,21 @@ export SEATA_CONFIG_ENV=test
 
 - Rename file.conf to file-env.conf,where env is the name of the environment. e.g. **file-test.conf**
 - Rename registry.conf to registry-env.conf,where env is the name of the environment. e.g. **registry-test.conf**
+- In the registry-test file, modify as follows:
+```shell
+registry {
+...
+file {
+    name = "file-test.conf"
+  }
+
+config {
+...
+file {
+    name = "file-test.conf"
+  }
+
+```
+
 
 After all the steps have been set up, you can start using Seata configuration isolation.
