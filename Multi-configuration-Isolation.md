@@ -10,12 +10,12 @@ Suppose we now have a test environment in which we want to read only the configu
 
 Seata provides two ways to set up different environments:
 
-- **-Denv=test**,where test is the name of the environment.
+- **-DseataConfigEnv=test**,where test is the name of the environment.
 ```shell
 
 e.g.(Linux)
 
-sh seata-server.sh -Denv=test
+sh seata-server.sh -DseataConfigEnv=test
 ```
 - Use **SEATA_CONFIG_ENV** as the key of environment variable,and it's value will be the name of the environment.[**recommended**]
 ```shell
