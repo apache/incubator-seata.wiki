@@ -33,8 +33,8 @@ export SEATA_CONFIG_ENV=test
 
 ### 2.Name the new configuration file
 
-- Rename file.conf to file-env.conf,where env is the name of the environment. e.g. **file-test.conf**
-- Rename registry.conf to registry-env.conf,where env is the name of the environment. e.g. **registry-test.conf**
+- Copy and rename file.conf to file-env.conf,where env is the name of the environment. e.g. **file-test.conf**
+- Copy and rename registry.conf to registry-env.conf,where env is the name of the environment. e.g. **registry-test.conf**
 - In the registry-test.conf file, modify as follows:
 ```shell
 registry {
