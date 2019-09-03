@@ -2,6 +2,15 @@
 
 Seata supports Multi-configuration Isolation since 0.6.1,You can configure it in the following steps.
 
+### Note that,the name of environment has been changed currently,will be release in next vererion(after 0.8.0).if you are building seata locally,please be ware of these changes.and these changes are showing below:
+```shell
+For JVM parameter:
+BEFORE                          AFTER
+seataConfigEnv       ->        seataEnv
+For system variable:
+BEFORE                          AFTER
+SEATA_CONFIG_ENV     ->        SEATA_ENV
+```
 ## use case 
 
 Suppose we now have a test environment in which we want to read only the configuration items corresponding to the test environment.
