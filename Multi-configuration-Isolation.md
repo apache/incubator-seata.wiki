@@ -7,7 +7,7 @@ Seata supports Multi-configuration Isolation since 0.6.1,You can configure it in
 For JVM parameter:
 BEFORE                          AFTER
 seataConfigEnv       ->        seataEnv
-For system variable:
+For system environment variable:
 BEFORE                          AFTER
 SEATA_CONFIG_ENV     ->        SEATA_ENV
 ```
