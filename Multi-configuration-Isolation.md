@@ -2,7 +2,7 @@
 
 Seata supports Multi-configuration Isolation since 0.6.1,You can configure it in the following steps.
 
-### Note that,the name of environment has been changed currently,will be release in next version(after 0.8.0).if you are building seata locally,please be ware of these changes.and these changes are showing below:
+### Note that,the name of environment has been changed currently,will be released in next version(after 0.8.0).if you are building seata locally,please be ware of these changes.and these changes are showing below:
 ```shell
 For JVM parameter:
 BEFORE                          AFTER
