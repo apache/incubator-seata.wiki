@@ -2,29 +2,21 @@
 
 Seata supports Multi-configuration Isolation since 0.6.1,You can configure it in the following steps.
 
-### Note that,the name of environment has been changed currently,will be released in next version(after 0.8.0).if you are building seata locally,please be ware of these changes.and these changes are showing below:
-```shell
-For JVM parameter:
-BEFORE                          AFTER
-seataConfigEnv       ->        seataEnv
-For system environment variable:
-BEFORE                          AFTER
-SEATA_CONFIG_ENV     ->        SEATA_ENV
-```
+### Note that,after 0.8.1,the -DseataEnv will be removed.And we added a new parameter option '-e' for setting the name of environment for server side.
+
 ## use case 
 
 Suppose we now have a test environment in which we want to read only the configuration items corresponding to the test environment.
 
 ### 1.Environment Configuration 
-
 Seata provides two ways to set up different environments:
 
-- **-DseataEnv=test**,where test is the name of the environment.
+- **-e test**,where test is the name of the environment.(**This can be only used for server side**)
 ```shell
 
 e.g.(Linux)
 
-sh seata-server.sh -DseataEnv=test
+sh seata-server.sh -e test
 ```
 - Use **SEATA_ENV** as the key of environment variable,and it's value will be the name of the environment.[**recommended**]
 ```shell
@@ -39,7 +31,6 @@ export SEATA_ENV=test
 
 #source /etc/profile
 ```
-
 ### 2.Name the new configuration file
 
 - Copy and rename file.conf to file-env.conf,where env is the name of the environment. e.g. **file-test.conf**
