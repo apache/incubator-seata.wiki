@@ -1,3 +1,6 @@
+This Article has been moved to http://seata.io/zh-cn/docs/user/quickstart.html
+
+
 # Quick Start
 
 Let's begin with a Microservices example.
