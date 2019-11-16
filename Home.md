@@ -1,6 +1,7 @@
 ~~[中文版](https://github.com/alibaba/fescar/wiki/Home_Chinese)~~
 
 All docs are moved to http://seata.io/ now 
+---
 * ~~[Overview](https://github.com/alibaba/fescar/wiki/Overview)~~
 * ~~User Guide~~
   - ~~[Quick Start](https://github.com/alibaba/fescar/wiki/Quick-Start)~~
