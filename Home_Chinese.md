@@ -1,4 +1,6 @@
 [English](https://github.com/alibaba/fescar/wiki)
+
+所有信息问题请查看官方文档： http://seata.io/zh-cn/  
 ---
 * [概览](https://github.com/alibaba/fescar/wiki/%E6%A6%82%E8%A7%88)
 * 用户指南
