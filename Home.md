@@ -1,3 +1,6 @@
+
+[meeting](https://github.com/seata/seata/wiki/meeting)
+
 ~~[中文版](https://github.com/alibaba/fescar/wiki/Home_Chinese)~~
 
 All docs are moved to http://seata.io/ now 
