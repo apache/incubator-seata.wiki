@@ -5,18 +5,18 @@
 ## 快速原型
 
 - [ ] 状态调色板 (10 个绘图元素)
-  
-  <img width="130" alt="image" src="https://github.com/seata/seata/assets/32592585/59eb0d3e-3240-4c1c-bea8-e260c6c2a9f9">
+
+  ![img](https://github.com/seata/seata/assets/32592585/59eb0d3e-3240-4c1c-bea8-e260c6c2a9f9)\
 
 - [ ] 绘图工具，比如连接、拉索 等等
   
-  <img width="401" alt="image" src="https://github.com/seata/seata/assets/32592585/964a703f-845a-415e-b94f-fde0e46acf72">
+  ![img](https://github.com/seata/seata/assets/32592585/964a703f-845a-415e-b94f-fde0e46acf72)
 
 - [ ] 绘图特性，比如网格粘贴 (grid snapping), 边路由 (edge routing) 等等
 
 - [ ] 属性编辑
 
-  <img width="218" alt="image" src="https://github.com/seata/seata/assets/32592585/4e7b8e62-7629-4417-994f-3a6ee960b950">
+  ![img](https://github.com/seata/seata/assets/32592585/4e7b8e62-7629-4417-994f-3a6ee960b950)
 
 - [ ] 导入导出
 
@@ -27,7 +27,7 @@
 - [ ] 属性面板
   目前，我们允许用户通过直接编写 JSON 来编辑属性。 然而它是属性编辑的临时解决方案。 更合适的方式应该是属性面板。
   
-  <img width="306" alt="image" src="https://github.com/seata/seata/assets/32592585/ce678cd1-5091-457e-b6df-d7df36866dc9">
+  ![img](https://github.com/seata/seata/assets/32592585/ce678cd1-5091-457e-b6df-d7df36866dc9)
 
 
 - [ ] 自动布局
