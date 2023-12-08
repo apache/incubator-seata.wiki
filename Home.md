@@ -1,7 +1,7 @@
 
 [meeting](https://github.com/seata/seata/wiki/meeting)   
-[Compliance](https://github.com/seata/seata/wiki/Compliance)    
-[dependency security]()   
+[compliance](https://github.com/seata/seata/wiki/Compliance)    
+[dependency security](https://github.com/seata/seata/wiki/security)   
 
 ~~[中文版](https://github.com/alibaba/fescar/wiki/Home_Chinese)~~
 
