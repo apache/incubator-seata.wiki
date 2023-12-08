@@ -5,7 +5,7 @@
 Website(seata.io):    
 1. [Finished] The default language of the page is English.
 2. [Finished] Add license checking, remove incompatible and unrecognized licenses.
-3. [Finished] Remove all commercial links and recruitment information.
+3. [Finished] Remove all commercial links, recruitment information and developer list.
 4. [Finished] Add project history documentation and remove Alibaba keywords from the homepage.
 
 
