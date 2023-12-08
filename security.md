@@ -10,3 +10,9 @@
 3. [doing] The seata/seata has a significant number of backend vulnerabilities, with numerous compatibility issues with H2. There are currently two PRs addressing these: #5950 and #5956.
 
 
+[TODO]Current security vulnerability status: 
+- seata-go: 5 
+- seata-samples: 125
+
+
+
