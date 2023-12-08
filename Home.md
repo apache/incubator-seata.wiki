@@ -2,7 +2,7 @@
 [meeting](https://github.com/seata/seata/wiki/meeting)   
 [compliance](https://github.com/seata/seata/wiki/Compliance)    
 [dependency security](https://github.com/seata/seata/wiki/security)   
-[sign-icla-mail-template](https://github.com/seata/seata/wiki/sign%E2%80%90icla%E2%80%90mail%E2%80%90template)
+[sign-icla-mail-template](https://github.com/seata/seata/wiki/sign%E2%80%90icla%E2%80%90mail%E2%80%90template)    
 [public-relations-document](https://github.com/seata/seata/wiki/public-relations-document)
 
 ~~[中文版](https://github.com/alibaba/fescar/wiki/Home_Chinese)~~
