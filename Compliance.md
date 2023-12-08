@@ -10,6 +10,10 @@ Website(seata.io https://github.com/seata/seata.github.io/commits/docusaurus):
 5. [Finished] Add front-end specification documentation and PR (Pull Request) templates.
 
 
+[TODO] Rectification of unrecognized licenses.
+
+- seata/seata
+- seata/seata-go
 
 
 
