@@ -26,4 +26,32 @@
 | https://github.com/seata/seata/pull/3948   |   close |1. tcc二阶段异步下发 |
 | https://github.com/seata/seata/pull/3974  |   open|1. rocketmq支持，纳入到2.1发版中,但是作者已经联系不上,预计社区自行完成 |
 | https://github.com/seata/seata/pull/4052   |   open|1. 纳入到2.x backlog中，黑名单支持 |
-| https://github.com/seata/seata/pull/4053   |   close |1. 限流支持，2.xbacklog |
+| https://github.com/seata/seata/pull/4053   |   open|1. 限流支持，2.xbacklog |
+| https://github.com/seata/seata/pull/4096   |   open|1. 纳入2.1支持，db2 at模式 |
+| https://github.com/seata/seata/pull/4133   |   open|1. h2 at模式，有大量冲突 |
+| https://github.com/seata/seata/pull/4146   |   close|1. 远程配置和本地配置合并，远程配置优先级大于本地配置 待社区讨论 |
+| https://github.com/seata/seata/pull/3926   |   open|1. 纳入2.x backlog中，tls支持 |
+| https://github.com/seata/seata/pull/1816   |   close|1. dubbo tcc分支端无法注册问题，统一由瑞姗重构代码处理掉 |
+| https://github.com/seata/seata/pull/2820   |   close|1. 修复OperationRecognizerHolder在DruidIsolationClassLoader下重复加载输出警告日志的问题 |
+| https://github.com/seata/seata/pull/4254   |   close|1. 建议重新提pr，主要目的是允许Statement，多条插入 |
+| https://github.com/seata/seata/pull/4390   |   close|1. 参与者触发hook |
+| https://github.com/seata/seata/pull/4401   |   close|1. 需要迁移到2.x，达到防悬挂效果后，异步删除掉这条status=1的防悬挂日志，避免堆积 |
+| https://github.com/seata/seata/pull/4410   |   merge|1. 修复高版本jdk打包后，jdk8引入后NoSuchMethodError |
+| https://github.com/seata/seata/pull/4265   |   open|1. 跳过虚拟列，后续基于2.x重新提交 |
+| https://github.com/seata/seata/pull/4402   |   open|1. at mysql 多种datatype测试 |
+| https://github.com/seata/seata/pull/4473   |   merge|1. tcc application data大小限制 |
+| https://github.com/seata/seata/pull/4475   |   close|1. 通过channelInactive快速回滚对应tm begin的事务 |
+| https://github.com/seata/seata/pull/4509   |   close|1. 支持oracle 批量插入和select insert |
+| https://github.com/seata/seata/pull/4513   |   close|1. 支持servicecomb配置注册中心 |
+| https://github.com/seata/seata/pull/4527   |   close|1. 支持本地防悬挂表存储tcc上下文 |
+| https://github.com/seata/seata/pull/4559   |   close|1. 允许在回滚的时候，忽略一些字段的校验 |
+| https://github.com/seata/seata/pull/4569   |   close|1. 升级协议版本，待讨论先关闭 |
+| https://github.com/seata/seata/pull/4702   |   close|1. 统一日志采集，排除kafka appender，自实现发送kafka |
+| https://github.com/seata/seata/pull/4748   |   open|1. 修复读已提交隔离级别下，前后镜像查出数据不同，导致漏回滚，该pr需要再同步一份至2.x |
+| https://github.com/seata/seata/pull/4766   |   close|1. undolog+事务整体增删改轨迹发送至kafka和rocketmq |
+| https://github.com/seata/seata/pull/4816   |   close|1. Seata 控制台可长连接管理 |
+| https://github.com/seata/seata/pull/4825   |   close|1. ob oracle 模式支持pr，需要提交到2.x |
+| https://github.com/seata/seata/pull/4855   |   close|1. 去除redis异常时的unwatch |
+| https://github.com/seata/seata/pull/4862   |   close|1. rm hook |
+| https://github.com/seata/seata/pull/4878   |   close|1. client metrics 需要提交到2.x |
+| https://github.com/seata/seata/pull/5009  |   close|1. mysql oracle pgsql  insert into t(id,a,b) select * from t2 支持 |
