@@ -1,4 +1,6 @@
-
+[architecture-doc](https://github.com/seata/seata/wiki/architecture-doc)
+[design-doc](https://github.com/seata/seata/wiki/design-doc)
+[test-doc](https://github.com/seata/seata/wiki/test-doc)
 [meeting](https://github.com/seata/seata/wiki/meeting)   
 [compliance](https://github.com/seata/seata/wiki/Compliance)    
 [dependency security](https://github.com/seata/seata/wiki/security)   
