@@ -2,7 +2,7 @@
 [dependency security](https://github.com/seata/seata/wiki/security)   
 [sign-icla-mail-template](https://github.com/seata/seata/wiki/sign%E2%80%90icla%E2%80%90mail%E2%80%90template)    
 [public-relations-document](https://github.com/seata/seata/wiki/public-relations-document)  
-\n
+
 [Architecture](https://github.com/seata/seata/wiki/Architecture)   
 [Design](https://github.com/seata/seata/wiki/Design)    
 [Test](https://github.com/seata/seata/wiki/Test)       
