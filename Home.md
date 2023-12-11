@@ -1,12 +1,14 @@
-[meeting](https://github.com/seata/seata/wiki/meeting)     
 [compliance](https://github.com/seata/seata/wiki/Compliance)    
 [dependency security](https://github.com/seata/seata/wiki/security)   
 [sign-icla-mail-template](https://github.com/seata/seata/wiki/sign%E2%80%90icla%E2%80%90mail%E2%80%90template)    
 [public-relations-document](https://github.com/seata/seata/wiki/public-relations-document)  
+\n
+[Architecture](https://github.com/seata/seata/wiki/Architecture)   
+[Design](https://github.com/seata/seata/wiki/Design)    
+[Test](https://github.com/seata/seata/wiki/Test)       
+[Ops](https://github.com/seata/seata/wiki/Ops)      
+[meeting](https://github.com/seata/seata/wiki/meeting)    
 
-[architecture-doc](https://github.com/seata/seata/wiki/architecture-doc)   
-[design-doc](https://github.com/seata/seata/wiki/design-doc)    
-[test-doc](https://github.com/seata/seata/wiki/test-doc)     
 
 ~~[中文版](https://github.com/alibaba/fescar/wiki/Home_Chinese)~~
 
