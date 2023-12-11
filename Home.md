@@ -7,7 +7,7 @@
 [Design](https://github.com/seata/seata/wiki/Design)    
 [Test](https://github.com/seata/seata/wiki/Test)       
 [Ops](https://github.com/seata/seata/wiki/Ops)      
-[meeting](https://github.com/seata/seata/wiki/meeting)    
+[Meeting](https://github.com/seata/seata/wiki/Meeting)    
 
 
 ~~[中文版](https://github.com/alibaba/fescar/wiki/Home_Chinese)~~
