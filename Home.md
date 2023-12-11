@@ -8,7 +8,6 @@
 [Test](https://github.com/seata/seata/wiki/Test)       
 [Ops](https://github.com/seata/seata/wiki/Ops)      
 [Meeting](https://github.com/seata/seata/wiki/Meeting)    
-[Archive](https://github.com/seata/seata/wiki/Archive)    
 
 
 ~~[中文版](https://github.com/alibaba/fescar/wiki/Home_Chinese)~~
