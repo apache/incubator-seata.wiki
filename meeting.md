@@ -5,3 +5,4 @@
 
 ## Ad-hoc meeting
 [Seata Operator ‐ November 28th, 2023.](https://github.com/seata/seata/wiki/20231128)
+[Seata Go Saga ‐ December 13th, 2023.](https://github.com/seata/seata/wiki/20231213)
