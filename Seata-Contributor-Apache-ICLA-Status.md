@@ -49,7 +49,7 @@
 | tswstarplanet | tswopensource@163.com | |
 | xm-king | tianming.xm@gmail.com | |
 | spilledyear | spilledyear@outlook.com | |
-| slievrly | slievrly@163.com | jimin.jm@alibaba-inc.com
+| slievrly | slievrly@163.com | |
 | sharajava | sharajava@gmail.com | |
 | zhangthen | shaohui.zs@antfin.com | |
 | tinycedar | qienlin@outlook.com | |
