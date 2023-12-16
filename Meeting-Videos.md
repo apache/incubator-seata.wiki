@@ -1,5 +1,5 @@
 | title | datetime | link |
-|:--------| :---------:|--------:|
+|:--------| :---------|--------|
 |Seata-2023讨论会|20230104|https://seata-io.oss-cn-hangzhou.aliyuncs.com/seata/meeting/Seata-2023%E8%AE%A8%E8%AE%BA%E4%BC%9A.mp4|
 |Seata-1.6剩余prreview|20230105|https://seata-io.oss-cn-hangzhou.aliyuncs.com/seata/meeting/Seata-1.6%E5%89%A9%E4%BD%99prreview.mp4|
 |Seata-Raft 2023设计分享|20230107|https://seata-io.oss-cn-hangzhou.aliyuncs.com/seata/meeting/20230107-140633_%E9%99%88%E5%81%A5%E6%96%8C_Seata-Raft%202023%E8%AE%BE%E8%AE%A1%E5%88%86%E4%BA%AB_video.mp4|
