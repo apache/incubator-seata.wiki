@@ -81,5 +81,5 @@
 | InstallingB | | |
 | lj2018110133 | | |
 | summerjava | | |
-| Pinocchio2018 | | |
+| Pinocchio2018 | zhangsiyu2018@qq.com | |
 | JavaLionLi | | |
