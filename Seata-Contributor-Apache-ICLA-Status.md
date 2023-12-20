@@ -70,16 +70,16 @@
 | lightClouds917 | 1186355422@qq.com | |
 | caohdgege | 1170050364@qq.com | |
 | XCXCXCXCX | 1158840657@qq.com | |
-| springlayer | | |
+| springlayer | 1251247744@qq.com| |
 | mxszs | | |
-| ptyin | | |
+| ptyin |ptyin@outlook.com | |
 | cherrylzhao | | |
 | Bughue | | |
-| zhaoyuguang | | |
+| zhaoyuguang | zhaoyuguang@apache.org| |
 | helloworlde | | |
 | 0000005 | | |
 | InstallingB | | |
-| lj2018110133 | | |
+| lj2018110133 | zaifeng.lj@alibaba-inc.com| |
 | summerjava | | |
 | Pinocchio2018 | zhangsiyu2018@qq.com | |
 | JavaLionLi | | |
