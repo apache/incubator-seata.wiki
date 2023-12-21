@@ -12,6 +12,7 @@ PolarDB support:
 - [report](https://github.com/apache/incubator-seata/wiki/polardb-support-acceptance-report)
 
 Seata-Ctl:
+- [survey](https://github.com/apache/incubator-seata/wiki/ctl-survey)
 - [design](https://github.com/apache/incubator-seata/wiki/ctl-design)
 - [report](https://github.com/apache/incubator-seata/wiki/ctl-report)
 - [roadmap](https://github.com/apache/incubator-seata/wiki/ctl-planning)
