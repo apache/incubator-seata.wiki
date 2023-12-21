@@ -16,3 +16,15 @@ Seata-Ctl:
 - [design](https://github.com/apache/incubator-seata/wiki/ctl-design)
 - [report](https://github.com/apache/incubator-seata/wiki/ctl-report)
 - [roadmap](https://github.com/apache/incubator-seata/wiki/ctl-planning)
+
+Saga Parallel Task:
+- [survey](https://github.com/apache/incubator-seata/wiki/parallel-task-survey)
+- [design](https://github.com/apache/incubator-seata/wiki/parallel-task-design)
+
+Saga Stream Builder:
+- [survey](https://github.com/apache/incubator-seata/wiki/steam-builder-survey)
+- [design](https://github.com/apache/incubator-seata/wiki/steam-builder-design)
+
+Saga Expression Decoupling:
+- [survey](https://github.com/apache/incubator-seata/wiki/expression-decoupling-survey)
+- [design](https://github.com/apache/incubator-seata/wiki/expression-decoupling-design)
