@@ -13,4 +13,4 @@ PolarDB support:
 
 Seata-Ctl:
 - [design]
-- [Planning]
+- [roadmap](https://github.com/apache/incubator-seata/wiki/ctl-planning)
