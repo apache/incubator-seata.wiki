@@ -1,8 +1,4 @@
-### 实现用于服务发现和注册的namingServer项目申请书
-
-
-
-![image-20230515095450335](C:\Users\jiang\AppData\Roaming\Typora\typora-user-images\image-20230515095450335.png)
+![image](https://github.com/apache/incubator-seata/assets/19943636/999225ca-0054-43a9-a6c2-8a5efda15a74)
 
 用于服务注册与发现的namingserver结构图如图所示。由于在微服务的架构下，系统被拆分成多个微服务，而每个微服务下又有很多实例，不同服务的部署位置和网络拓扑结构复杂，服务之间的通信较为困难，如果每次新增或者删除一个实例都需要人工去修改其它依赖该服务的实例，过于复杂和繁琐。因此，通过namingserver来维护所有服务信息，实现动态地注册和发现服务是解决该问题的方法。
 
@@ -57,7 +53,7 @@ Gossip协议是一种去中心化的协议，它不需要全局的控制节点�
 
 ##### 无状态
 
-![image-20230524205646449](C:\Users\jiang\AppData\Roaming\Typora\typora-user-images\image-20230524205646449.png)
+![image](https://github.com/apache/incubator-seata/assets/19943636/370fa190-0637-431d-87e4-a9b1624dc8ae)
 
 在该设计下，节点是无状态的，节点之间不进行通信，client与seata-nameserver进行通信时采用http协议，每一个server在做服务注册的时候需要向每个节点发送服务注册请求，client在进行服务发现时只需要选择其中一个节点进行通信即可。当某个节点故障时，只需要换个节点通信即可。当有新节点加入集群时，可以随机选择一个节点，复制其信息。
 
@@ -83,7 +79,7 @@ Gossip协议是一种去中心化的协议，它不需要全局的控制节点�
 
   > 在实际实现的过程中，我们可以通过设置节点之间传播的预定数量大小和传播的频率来控制收敛到最终一致状态的时间
 
-![image-20230524214038883](C:\Users\jiang\AppData\Roaming\Typora\typora-user-images\image-20230524214038883.png)
+![image](https://github.com/apache/incubator-seata/assets/19943636/b04ecdc7-3636-489b-92ac-0020d0f7cd2a)
 
 在该设计下，seata-namespace之间的节点是有状态的，它们之间通过gossip协议进行消息的广播。
 
@@ -101,17 +97,17 @@ Gossip协议是一种去中心化的协议，它不需要全局的控制节点�
 
 目前seata配置第三方注册中心的方式是由开发人员手动配置，如下图
 
-![image-20230524181928205](C:\Users\jiang\AppData\Roaming\Typora\typora-user-images\image-20230524181928205.png)
+![image](https://github.com/apache/incubator-seata/assets/19943636/d52ccb9c-9e8d-4d2e-a1b5-5ee25497d272)
 
 这样实现的弊端是业务开发人员需要耗费精力去配置使用到的中间件。
 
 因此，我们考虑将业务开发人员与seata第三方注册中心的入口统一，业务人员只需要与seata-nameserver进行交互。server向seata-nameserver注册服务，seata-nameserver保存与第三方注册中心通信的密钥，自动帮其注册到背后的第三方注册中心，这样做的好处是大大减少了开发人员所需要的配置，使其聚焦于业务实现。如下图。
 
-![image-20230524202604397](C:\Users\jiang\AppData\Roaming\Typora\typora-user-images\image-20230524202604397.png)
+![image](https://github.com/apache/incubator-seata/assets/19943636/051c4639-c8f3-4981-9b5d-3b5390404bc9)
 
 对于第三方注册中心，我们可以设置一个监听器监听seata服务注册的情况，并且每隔一段时间将所有已注册的服务全量推送到第三方注册中心中。
 
-![image-20230524203136676](C:\Users\jiang\AppData\Roaming\Typora\typora-user-images\image-20230524203136676.png)
+![image](https://github.com/apache/incubator-seata/assets/19943636/2b28996f-e604-4740-8552-cb79f8ebe3ad)
 
 具体流程如下：
 
