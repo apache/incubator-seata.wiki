@@ -28,3 +28,8 @@ Saga Stream Builder:
 Saga Expression Decoupling:
 - [survey](https://github.com/apache/incubator-seata/wiki/expression-decoupling-survey)
 - [design](https://github.com/apache/incubator-seata/wiki/expression-decoupling-design)
+
+NamingServer support:
+- [survey](https://github.com/apache/incubator-seata/wiki/NamingServer-support-survey)
+- [design](https://github.com/apache/incubator-seata/wiki/NamingServer-support-design)
+- [report](https://github.com/apache/incubator-seata/wiki/NamingServer-support-acceptance-report)
