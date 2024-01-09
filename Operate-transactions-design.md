@@ -10,11 +10,13 @@ RollbackRetryTimeout
 
 下⽂的 **重试** ，**失败** 状态指上述这些状态
 
-## 1. 释放全局锁：
+## 1. 全局锁操作功能设计：
+
+### 1.1. **释放** 全局锁：
 ![图片](https://github.com/apache/incubator-seata/assets/1527893/deb8168a-3185-4c38-baca-46d69dab973a)
 
 
-## 2. 全局事务操作功能设计：
+## 2. **全局事务** 操作功能设计：
 
 ### 2.1）删除全局事务：
 ![图片](https://github.com/apache/incubator-seata/assets/1527893/f222c21c-d0a5-4577-8565-79a2d95b0e88)
@@ -52,3 +54,15 @@ RollbackRetryTimeout
   - Committing, CommitRetrying, AsyncCommitting, Committed
   - TimeoutRollbacking, TimeoutRollbackRetrying, RollbackRetrying, Rollbacking
   - Begin
+
+## 3. **分⽀事务** 操作功能设计：
+
+分⽀事务⼤部分状态未持久化，因此操作仍⽤全局事务状态作为依据。
+
+### 3.1）停⽌提交/回滚重试：
+![图片](https://github.com/apache/incubator-seata/assets/1527893/422b02a7-0aaa-4a00-9bf9-28189ffad13d)
+
+### 3.2）继续提交/回滚重试：
+
+
+### 3.3）更换状态操作示意图：
