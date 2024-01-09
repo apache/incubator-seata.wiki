@@ -31,7 +31,7 @@ RollbackRetryTimeout
 > 注意：定时任务跳过该全局事务为PhaseTwo_STOP_Retryable的状态即可
 
 ### 2.5）发起单次提交/回滚：
-
+![图片](https://github.com/apache/incubator-seata/assets/1527893/6425d660-c735-4e3a-b2d5-153f6a5df87e)
 
 ### 2.6）变更状态操作：
 ![图片](https://github.com/apache/incubator-seata/assets/1527893/685427c4-8b18-48b9-942a-f229ac4ab873)
