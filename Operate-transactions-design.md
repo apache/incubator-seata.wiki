@@ -42,3 +42,15 @@ Seata存在四种模式：AT、TCC、XA、SAGA，和三种重要数据：全局�
 - RollbackRetryTimeout：最终状态，定时任务重试回滚超时，不会持久化，仅仅做通知
 
 ### 2）分支事务状态：
+- Registered：注册分支
+- PhaseOne_Done：仅仅AT模式，分支事务commit时设置（不一定会，根据配置）
+- PhaseOne_Failed：分支事务执行失败，分支事务rollback时设置（肯定会）
+- PhaseOne_Timeout：未使用
+- PhaseTwo_Committed：TC向RM发送分支事务提交，提交成功后RM返回该状态（不会持久化，直接remove分支）
+- PhaseTwo_CommitFailed_Retryable：TC向RM发送分支事务提交，提交失败后RM返回该状态（不同模式处理具体不同）（不会持久化，全局事务会持久化相应状态，见上）
+- PhaseTwo_CommitFailed_Unretryable：TC向RM发送分支事务提交，分支事务提交出现异常返回该状态（不同模式处理具体不同）（不会持久化，全局事务会持久化相应状态，见上）
+- PhaseTwo_Rollbacked：TC向RM发送分支事务回滚，回滚成功后RM返回该状态（不会持久化，直接remove分支）
+- PhaseTwo_RollbackFailed_Retryable：TC向RM发送分支事务提交，提交失败后RM返回该状态（不同模式处理具体不同）（不会持久化，全局事务会持久化相应状态，见上）
+- PhaseTwo_RollbackFailed_Unretryable：TC向RM发送分支事务提交，分支事务提交出现异常返回该状态（不同模式处理具体不同）（不会持久化，全局事务会持久化相应状态，见上）
+- PhaseTwo_CommitFailed_XAER_NOTA_Retryable：针对XA提交失败重试（不会持久化，不过全局事务会设置为重试状态）
+- PhaseTwo_RollbackFailed_XAER_NOTA_Retryable：针对XA回滚失败重试（不会持久化，不过全局事务会设置为重试状态）
