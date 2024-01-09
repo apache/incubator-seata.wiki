@@ -168,7 +168,7 @@ POST、PUT等请求方法进行操作，方便且灵活。可以通过HTTP头部
 
 为了支持seata中事务与server集群之间的映射关系，可以采用如下图的transctionGroups的结构，每个单元由两部分组成，一部分是groupId，代表事务id，另一部分是servers，代表与该事务分组关联的服务集群。可以用哈希表维护transctionGroups数据，key是groupId，value是servers，这样可以通过事务来获取事务所关联的服务集群。
 
-```
+```json
 {
   "transactionGroups": [
     {
@@ -223,7 +223,7 @@ POST、PUT等请求方法进行操作，方便且灵活。可以通过HTTP头部
 
 
 
-```
+```yaml
 spring:
   cloud:
     nacos:
