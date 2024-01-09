@@ -23,6 +23,7 @@ RollbackRetryTimeout
 ![图片](https://github.com/apache/incubator-seata/assets/1527893/daa9cec4-180b-464f-8e04-8b35a99522a2)
 
 ### 2.3）继续提交/回滚重试：
+![图片](https://github.com/apache/incubator-seata/assets/1527893/9daffc6f-6ea5-4a6b-a1e7-f73ef9354306)
 
 ### 2.4）更换状态操作示意图：
 ![图片](https://github.com/apache/incubator-seata/assets/1527893/e6aa328f-643c-4c20-a35f-1da6a705ebe5)
@@ -30,7 +31,7 @@ RollbackRetryTimeout
 > 注意：定时任务跳过该全局事务为PhaseTwo_STOP_Retryable的状态即可
 
 ### 2.5）发起单次提交/回滚：
-![图片](https://github.com/apache/incubator-seata/assets/1527893/deb8168a-3185-4c38-baca-46d69dab973a)
+
 
 ### 2.6）变更状态操作：
 ![图片](https://github.com/apache/incubator-seata/assets/1527893/685427c4-8b18-48b9-942a-f229ac4ab873)
