@@ -49,4 +49,7 @@ RollbackRetryTimeout
 - 已结束的全局事务状态有：
   - 失败的状态：CommitFailed，RollbackFailed，TimeoutRollbackFailed，CommitRetryTimeout，RollbackRetryTimeout
   - 其他状态：Committed，Rollbacked，Finished
-- 还未结束的全局事务：GlobalStatus.Committing, GlobalStatus.CommitRetrying, GlobalStatus.Committed，GlobalStatus.TimeoutRollbacking,GlobalStatus.TimeoutRollbackRetrying, GlobalStatus.RollbackRetrying, GlobalStatus.Rollbacking，GlobalStatus.Begin，GlobalStatus.AsyncCommitting
+- 还未结束的全局事务：
+  - Committing, CommitRetrying, AsyncCommitting, Committed
+  - TimeoutRollbacking, TimeoutRollbackRetrying, RollbackRetrying, Rollbacking
+  - Begin
