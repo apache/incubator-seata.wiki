@@ -36,12 +36,11 @@ RollbackRetryTimeout
 ### 2.6）变更状态操作：
 ![图片](https://github.com/apache/incubator-seata/assets/1527893/685427c4-8b18-48b9-942a-f229ac4ab873)
 
-> 问题：<br>
-> 将失败的修改为重试状态：
-> - CommitFailed / RollbackFailed ：是否要考虑超时时间问题，因为这期间可能过了很久，修改后会⻢上超时⽽失败
-> - 针对TimeoutRollbackFailed / CommitRetryTimeout / RollbackRetryTimeout，有两个做法
->   - 不⽀持修改，直接报错
->   - ⽀持修改，但需要需要传⼊新的超时时间
+将失败的修改为重试状态：
+- CommitFailed / RollbackFailed ：是否要考虑超时时间问题，因为这期间可能过了很久，修改后会⻢上超时⽽失败
+- 针对TimeoutRollbackFailed / CommitRetryTimeout / RollbackRetryTimeout，有两个做法
+  - 不⽀持修改，直接报错
+  - ⽀持修改，但需要需要传⼊新的超时时间
 
 ### 2.7）修改超时时间：
 ![图片](https://github.com/apache/incubator-seata/assets/1527893/558542fa-0fb5-46be-9076-bcf5400ee842)
