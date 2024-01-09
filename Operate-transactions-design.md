@@ -69,9 +69,12 @@ RollbackRetryTimeout
 ### 3.3）更换状态操作示意图：
 ![图片](https://github.com/apache/incubator-seata/assets/1527893/0387d483-97a9-4684-9474-844a11cb7c97)
 
-
 > 注意：定时任务跳过该分⽀事务为 `PhaseTwo_STOP_Retryable` 的状态即可
 
 ### 3.4）删除分⽀事务
+![图片](https://github.com/apache/incubator-seata/assets/1527893/9813f5cf-e5bd-4d4e-8f5f-17ba3c456f17)
 
+
+## 4. 控制台前端设计：
+由于前端页面较为简单，操作功能，仅在原列表的后面添加一列，这里就不提供设计图了。
 
