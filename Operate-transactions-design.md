@@ -11,26 +11,26 @@ RollbackRetryTimeout
 下⽂的重试，失败状态指上述这些状态
 
 
-## 1. 全局事务操作功能设计：
+## 2. 全局事务操作功能设计：
 
-### 1.1）删除全局事务：
+### 2.1）删除全局事务：
 ![图片](https://github.com/apache/incubator-seata/assets/1527893/f222c21c-d0a5-4577-8565-79a2d95b0e88)
 
-### 1.2）停⽌提交/回滚重试：
+### 2.2）停⽌提交/回滚重试：
 ![图片](https://github.com/apache/incubator-seata/assets/1527893/3f6a2477-41d8-4d6e-a5f0-270e80acaa2a)
 
-### 1.3）继续提交/回滚重试：
+### 2.3）继续提交/回滚重试：
 ![图片](https://github.com/apache/incubator-seata/assets/1527893/685427c4-8b18-48b9-942a-f229ac4ab873)
 
-### 1.4）更换状态操作示意图：
+### 2.4）更换状态操作示意图：
 ![图片](https://github.com/apache/incubator-seata/assets/1527893/e6aa328f-643c-4c20-a35f-1da6a705ebe5)
 
 > 注意：定时任务跳过该全局事务为PhaseTwo_STOP_Retryable的状态即可
 
-### 1.5）发起单次提交/回滚：
+### 2.5）发起单次提交/回滚：
 ![Uploading 图片.png…]()
 
-### 1.6）变更状态操作：
+### 2.6）变更状态操作：
 ![Uploading 图片.png…]()
 
 > 问题：<br>
