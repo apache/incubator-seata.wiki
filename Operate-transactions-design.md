@@ -55,9 +55,9 @@ Seata存在四种模式：AT、TCC、XA、SAGA，和三种重要数据：全局�
 - PhaseTwo_CommitFailed_XAER_NOTA_Retryable：针对XA提交失败重试（不会持久化，不过全局事务会设置为重试状态）
 - PhaseTwo_RollbackFailed_XAER_NOTA_Retryable：针对XA回滚失败重试（不会持久化，不过全局事务会设置为重试状态）
 
-## 3.2. 对数据对象所需的操作进行分析：
+## 3.2. 对数据对象所需的操作进行梳理：
 
-### 3.2.1）全局事务操作分析：
+### 3.2.1）全局事务操作：
 
 - **删除全局事务操作：**
   - **Committing,Rollbacking ：** 不允许删除，正在提交/回滚，删除的话需要删除对应分支纪录，但
