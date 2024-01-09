@@ -1,9 +1,15 @@
 ## Biweekly meeting
+
+[Biweekly meeting - January 6th, 2024.](https://github.com/seata/seata/wiki/20240106)
+
+[Biweekly meeting - December 23th, 2023.](https://github.com/seata/seata/wiki/20231223)
+
 [Biweekly meeting - December 9th, 2023.](https://github.com/seata/seata/wiki/20231209)
 
 [Biweekly meeting - November 25th, 2023.](https://github.com/seata/seata/wiki/20231125)
 
 [Meeting Videos](https://github.com/seata/seata/wiki/Meeting-Videos)
+
 
 ## Ad-hoc meeting
 [Seata Operator ‐ November 28th, 2023.](https://github.com/seata/seata/wiki/20231128)
