@@ -230,10 +230,8 @@ spring:
       server-addr: localhost:8848
       discovery:
         cluster-name: HZ
-        group:test_group
-        namespace: 492a7d5d-237b-46a1-a99a-fa8e98e4b0f9 
-        
-
+        group: test_group
+        namespace: 492a7d5d-237b-46a1-a99a-fa8e98e4b0f9
 ```
 
 
