@@ -20,10 +20,9 @@ RollbackRetryTimeout
 ![图片](https://github.com/apache/incubator-seata/assets/1527893/f222c21c-d0a5-4577-8565-79a2d95b0e88)
 
 ### 2.2）停⽌提交/回滚重试：
-![图片](https://github.com/apache/incubator-seata/assets/1527893/3f6a2477-41d8-4d6e-a5f0-270e80acaa2a)
+![图片](https://github.com/apache/incubator-seata/assets/1527893/daa9cec4-180b-464f-8e04-8b35a99522a2)
 
 ### 2.3）继续提交/回滚重试：
-![图片](https://github.com/apache/incubator-seata/assets/1527893/685427c4-8b18-48b9-942a-f229ac4ab873)
 
 ### 2.4）更换状态操作示意图：
 ![图片](https://github.com/apache/incubator-seata/assets/1527893/e6aa328f-643c-4c20-a35f-1da6a705ebe5)
@@ -34,7 +33,7 @@ RollbackRetryTimeout
 ![图片](https://github.com/apache/incubator-seata/assets/1527893/deb8168a-3185-4c38-baca-46d69dab973a)
 
 ### 2.6）变更状态操作：
-![Uploading 图片.png…]()
+![图片](https://github.com/apache/incubator-seata/assets/1527893/685427c4-8b18-48b9-942a-f229ac4ab873)
 
 > 问题：<br>
 > 将失败的修改为重试状态：
