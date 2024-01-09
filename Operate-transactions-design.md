@@ -122,4 +122,8 @@ Seata存在四种模式：AT、TCC、XA、SAGA，和三种重要数据：全局�
 - 条件：全局事务状态为重试状态：CommitRetrying，TimeoutRollbacking，TimeoutRollbackRetrying，RollbackRetrying时允许删除，原因：其他状态的全局事务删除可能会导致脏写或没必要删除，这些状态的事务删除也会有脏写问题，但提前删除保证不会因为一直重试而不释放
 - 做法：删除对应的全局锁（对应DB一行纪录，LockManager方法即可）
 
-## 3.3 
+## 3.3 操作警告设计：
+针对以下操作，前端需要给出相应的警告提示：
+- 释放全局锁：提示用户可能出现脏写
+- 删除全局事务（状态为CommitRetrying,RollbackRetrying,TimeoutRollbacking,TimeoutRollbackRetrying时）：提示用户需要手工提交/回滚，可能出现全局事务提交/回滚不一致（因为删除后不会不在回滚/提交且删除时不会去尝试回滚/提交所有分支事务）
+- 删除分支事务（全局事务对应重试的状态）：提示用户需要手工提交/回滚，可能出现全局事务提交/回滚不一致（因为删除后不会不在回滚/提交且删除时不会去尝试回滚/提交该分支事务）
