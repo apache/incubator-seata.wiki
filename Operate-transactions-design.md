@@ -16,9 +16,9 @@ Seata存在四种模式：AT、TCC、XA、SAGA，和三种重要数据：全局�
 
 针对不同的模式、不同的数据、不同的状态，都需要不同的操作。
 
-## 3.1. 数据状态梳理：
+## 3.1. 对数据状态进行分析：
 
-### 1）全局事务状态：
+### 1）全局事务状态分析：
 - Begin：刚开启全局事务，分支事务可能正在执行或未执行
 - Committing：正在提交（所有分支事务执行完后，TM向TC发起全局提交）
 - CommitRetrying：提交分支事务返回的不是 `PhaseTwo_Committed` 跟 `PhaseTwo_CommitFailed_Unretryable`，或者分支事务提交出现异常，设置为该状态
@@ -41,7 +41,7 @@ Seata存在四种模式：AT、TCC、XA、SAGA，和三种重要数据：全局�
 - CommitRetryTimeout：最终状态，定时任务重试提交超时，不会持久化，仅仅做通知
 - RollbackRetryTimeout：最终状态，定时任务重试回滚超时，不会持久化，仅仅做通知
 
-### 2）分支事务状态：
+### 2）分支事务状态分析：
 - Registered：注册分支
 - PhaseOne_Done：仅仅AT模式，分支事务commit时设置（不一定会，根据配置）
 - PhaseOne_Failed：分支事务执行失败，分支事务rollback时设置（肯定会）
@@ -54,3 +54,44 @@ Seata存在四种模式：AT、TCC、XA、SAGA，和三种重要数据：全局�
 - PhaseTwo_RollbackFailed_Unretryable：TC向RM发送分支事务提交，分支事务提交出现异常返回该状态（不同模式处理具体不同）（不会持久化，全局事务会持久化相应状态，见上）
 - PhaseTwo_CommitFailed_XAER_NOTA_Retryable：针对XA提交失败重试（不会持久化，不过全局事务会设置为重试状态）
 - PhaseTwo_RollbackFailed_XAER_NOTA_Retryable：针对XA回滚失败重试（不会持久化，不过全局事务会设置为重试状态）
+
+## 3.2. 对数据对象所需的操作进行分析：
+
+### 1）全局事务操作分析：
+- 删除全局事务
+  - Committing,Rollbacking ：不允许删除，正在提交/回滚，删除的话需要删除对应分支纪录，但
+本身状态已经正在删除了，在手动删除一次也没意义
+  - CommitRetrying,RollbackRetrying,TimeoutRollbacking,TimeoutRollbackRetrying ：删
+除对应的分布式锁，删除分支事务但不会去调用对应的分支回滚/提交去通知RM，交由用户手工提
+交/回滚（出现异常的情况）
+  - AsyncCommitting：允许删除，删除对应的分布式锁，删除分支事务且会调用对应的分支回滚/提
+交去通知RM
+  - Begin与其他最终状态：不允许删除
+
+- 停止提交或回滚重试
+
+- 继续提交 或 回滚重试
+  - 尝试回滚的状态条件：
+    GlobalStatus.TimeoutRollbacking,GlobalStatus.TimeoutRollbackRetrying,GlobalStatus.RollbackRetrying, GlobalStatus.Rollbacking ，其中GlobalStatus.Rollbacking 需要判断 isDeadSession
+  - 尝试提交的状态条件： GlobalStatus.Committing, GlobalStatus.CommitRetrying ，其中GlobalStatus.Committing 需要判断 isDeadSession
+  - 做法：增多一个old_status字段与一个GlobalStatus的停止状态，停止提交/回滚时将 old_status设置为一开始的status字段对应的状态，然后把status字段设置为停止状态，定时任务就不会查询到停止状态的全局事务，自然不会进行重试，继续提交/回滚时update回去即可
+
+- 发起单次提交 / 回滚
+  - 单次提交
+条件：状态为CommitRetrying或AsyncCommitting
+做法：调用doGlobalCommit
+  - 单次回滚：
+条件：状态为RollbackRetrying，TimeoutRollbacking，TimeoutRollbackRetrying
+做法：调用doGlobalRollback
+5. 变更状态操作
+  - 可以将一些失败的状态改为重试的状态：比如CommitFailed或RollbackFailed改为CommitRetrying于RollbackRetrying
+  - 其他状态：不允许变更
+- 修改超时时间：
+进行Update的操作，修改字段timeout，因为有一个定时任务检查是否超时，因此可能存在误判，
+解决方法：在定时任务检查时更新条件加上timeout=xxx，如果修改失败则说明timeout被修改
+了，避免出现误判的情况
+
+
+### 2）分支事务操作分析：
+
+### 3）分布式锁操作分析：
