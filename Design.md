@@ -37,4 +37,3 @@ NamingServer support:
 Operate transactions on the console:
 - [survey](https://github.com/apache/incubator-seata/wiki/Operate-transactions-survey)
 - [design](https://github.com/apache/incubator-seata/wiki/Operate-transactions-design)
-- [test-case](https://github.com/apache/incubator-seata/wiki/Operate-transactions-test%E2%80%90case)
