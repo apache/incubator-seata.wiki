@@ -46,5 +46,7 @@ RollbackRetryTimeout
 ### 2.7）修改超时时间：
 ![图片](https://github.com/apache/incubator-seata/assets/1527893/558542fa-0fb5-46be-9076-bcf5400ee842)
 
-- 已结束的全局事务状态有：失败的状态+（CommitFailed，RollbackFailed，TimeoutRollbackFailed，CommitRetryTimeout，RollbackRetryTimeout）+Committed，Rollbacked，Finished
+- 已结束的全局事务状态有：
+  - 失败的状态：CommitFailed，RollbackFailed，TimeoutRollbackFailed，CommitRetryTimeout，RollbackRetryTimeout
+  - 其他状态：Committed，Rollbacked，Finished
 - 还未结束的全局事务：GlobalStatus.Committing, GlobalStatus.CommitRetrying, GlobalStatus.Committed，GlobalStatus.TimeoutRollbacking,GlobalStatus.TimeoutRollbackRetrying, GlobalStatus.RollbackRetrying, GlobalStatus.Rollbacking，GlobalStatus.Begin，GlobalStatus.AsyncCommitting
