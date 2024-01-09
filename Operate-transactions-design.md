@@ -16,9 +16,9 @@ Seata存在四种模式：AT、TCC、XA、SAGA，和三种重要数据：全局�
 
 针对不同的模式、不同的数据、不同的状态，都需要不同的操作。
 
-## 3.1. 对数据状态进行分析：
+## 3.1 对数据状态进行分析：
 
-### 1）全局事务状态分析：
+### 3.1.1） 全局事务状态分析：
 - Begin：刚开启全局事务，分支事务可能正在执行或未执行
 - Committing：正在提交（所有分支事务执行完后，TM向TC发起全局提交）
 - CommitRetrying：提交分支事务返回的不是 `PhaseTwo_Committed` 跟 `PhaseTwo_CommitFailed_Unretryable`，或者分支事务提交出现异常，设置为该状态
@@ -41,7 +41,7 @@ Seata存在四种模式：AT、TCC、XA、SAGA，和三种重要数据：全局�
 - CommitRetryTimeout：最终状态，定时任务重试提交超时，不会持久化，仅仅做通知
 - RollbackRetryTimeout：最终状态，定时任务重试回滚超时，不会持久化，仅仅做通知
 
-### 2）分支事务状态分析：
+### 3.1.2） 分支事务状态分析：
 - Registered：注册分支
 - PhaseOne_Done：仅仅AT模式，分支事务commit时设置（不一定会，根据配置）
 - PhaseOne_Failed：分支事务执行失败，分支事务rollback时设置（肯定会）
@@ -57,7 +57,7 @@ Seata存在四种模式：AT、TCC、XA、SAGA，和三种重要数据：全局�
 
 ## 3.2. 对数据对象所需的操作进行分析：
 
-### 1）全局事务操作分析：
+### 3.2.1）全局事务操作分析：
 
 - **删除全局事务操作：**
   - **Committing,Rollbacking ：** 不允许删除，正在提交/回滚，删除的话需要删除对应分支纪录，但
@@ -96,7 +96,7 @@ Seata存在四种模式：AT、TCC、XA、SAGA，和三种重要数据：全局�
 了，避免出现误判的情况
 
 
-### 2）分支事务操作分析：
+### 3.2.2）分支事务操作分析：
 
 - 大部分分支事务状态并没有持久化（包括也没在内存中改变），内存中会变化的都会持久化：
   - AT：Registered，PhaseOne_Done和PhaseOne_Failed会持久化
