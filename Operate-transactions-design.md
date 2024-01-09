@@ -59,39 +59,40 @@ Seata存在四种模式：AT、TCC、XA、SAGA，和三种重要数据：全局�
 
 ### 1）全局事务操作分析：
 
-- 删除全局事务操作：
-  - Committing,Rollbacking ：不允许删除，正在提交/回滚，删除的话需要删除对应分支纪录，但
+- **删除全局事务操作：**
+  - **Committing,Rollbacking ：** 不允许删除，正在提交/回滚，删除的话需要删除对应分支纪录，但
 本身状态已经正在删除了，在手动删除一次也没意义
-  - CommitRetrying,RollbackRetrying,TimeoutRollbacking,TimeoutRollbackRetrying ：删
+  - **CommitRetrying,RollbackRetrying,TimeoutRollbacking,TimeoutRollbackRetrying ：** 删
 除对应的分布式锁，删除分支事务但不会去调用对应的分支回滚/提交去通知RM，交由用户手工提
 交/回滚（出现异常的情况）
-  - AsyncCommitting：允许删除，删除对应的分布式锁，删除分支事务且会调用对应的分支回滚/提
+  - **AsyncCommitting：** 允许删除，删除对应的分布式锁，删除分支事务且会调用对应的分支回滚/提
 交去通知RM
-  - Begin与其他最终状态：不允许删除
+  - **Begin与其他最终状态：** 不允许删除
 
-- 停止提交或回滚重试操作：
+- **停止提交或回滚重试操作：**
 
-- 继续提交 或 回滚重试 操作：
-  - 尝试回滚的状态条件：
+- **继续提交 或 回滚重试 操作：**
+  - **尝试回滚的状态条件：**
     GlobalStatus.TimeoutRollbacking,GlobalStatus.TimeoutRollbackRetrying,GlobalStatus.RollbackRetrying, GlobalStatus.Rollbacking ，其中GlobalStatus.Rollbacking 需要判断 isDeadSession
-  - 尝试提交的状态条件： GlobalStatus.Committing, GlobalStatus.CommitRetrying ，其中GlobalStatus.Committing 需要判断 isDeadSession
-  - 做法：增多一个old_status字段与一个GlobalStatus的停止状态，停止提交/回滚时将 old_status设置为一开始的status字段对应的状态，然后把status字段设置为停止状态，定时任务就不会查询到停止状态的全局事务，自然不会进行重试，继续提交/回滚时update回去即可
+  - **尝试提交的状态条件：** GlobalStatus.Committing, GlobalStatus.CommitRetrying ，其中GlobalStatus.Committing 需要判断 isDeadSession
+  - **做法：** 增多一个old_status字段与一个GlobalStatus的停止状态，停止提交/回滚时将 old_status设置为一开始的status字段对应的状态，然后把status字段设置为停止状态，定时任务就不会查询到停止状态的全局事务，自然不会进行重试，继续提交/回滚时update回去即可
 
-- 发起单次提交 / 回滚 操作：
-  - 单次提交操作：
+- **发起单次提交 / 回滚 操作：**
+  - **单次提交操作：**
 条件：状态为CommitRetrying或AsyncCommitting
 做法：调用doGlobalCommit
-  - 单次回滚操作：
-条件：状态为RollbackRetrying，TimeoutRollbacking，TimeoutRollbackRetrying
-做法：调用doGlobalRollback
+  - **单次回滚操作：**
+**条件：** 状态为RollbackRetrying，TimeoutRollbacking，TimeoutRollbackRetrying
+**做法：** 调用doGlobalRollback
 
-- 变更状态操作：
+- **变更状态操作：**
   - 可以将一些失败的状态改为重试的状态：比如CommitFailed或RollbackFailed改为CommitRetrying于RollbackRetrying
   - 其他状态：不允许变更
 
-- 修改超时时间操作：
-进行Update的操作，修改字段timeout，因为有一个定时任务检查是否超时，因此可能存在误判，
-解决方法：在定时任务检查时更新条件加上timeout=xxx，如果修改失败则说明timeout被修改
+- **修改超时时间操作：**
+  进行Update的操作，修改字段timeout，因为有一个定时任务检查是否超时，因此可能存在误判。
+
+  **解决方法：** 在定时任务检查时更新条件加上timeout=xxx，如果修改失败则说明timeout被修改
 了，避免出现误判的情况
 
 
