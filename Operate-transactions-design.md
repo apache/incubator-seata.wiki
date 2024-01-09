@@ -1,12 +1,12 @@
 # 控制台操作事务功能设计
 
 ## 全局事务状态分为三⼤类：
-- 重试：GlobalStatus.Committing, GlobalStatus.CommitRetrying, GlobalStatus.Committed，
+- **重试：** GlobalStatus.Committing, GlobalStatus.CommitRetrying, GlobalStatus.Committed，
 GlobalStatus.TimeoutRollbacking,GlobalStatus.TimeoutRollbackRetrying,
 GlobalStatus.RollbackRetrying, GlobalStatus.Rollbacking
-- 失败：CommitFailed，RollbackFailed，TimeoutRollbackFailed，CommitRetryTimeout，
+- **失败：** CommitFailed，RollbackFailed，TimeoutRollbackFailed，CommitRetryTimeout，
 RollbackRetryTimeout
-- 其他：Begin，AsyncCommitting，Committed，Rollbacked，Finished
+- **其他：** Begin，AsyncCommitting，Committed，Rollbacked，Finished
 
 下⽂的 **重试** ，**失败** 状态指上述这些状态
 
