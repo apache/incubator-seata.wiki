@@ -55,16 +55,6 @@ RollbackRetryTimeout
   - TimeoutRollbacking, TimeoutRollbackRetrying, RollbackRetrying, Rollbacking
   - Begin
 
-> 当前操作存在的问题及解决方案：
-> 1. 111
-> 解决方案：
->
-> 2. 222
-> 解决方案：
->
-> 3. 333
-> 解决方案：
-
 
 ## 3. **分⽀事务** 操作功能设计：
 
@@ -77,7 +67,7 @@ RollbackRetryTimeout
 ![图片](https://github.com/apache/incubator-seata/assets/1527893/d8e0e123-1e96-4445-8e3a-e7f70b30d49e)
 
 ### 3.3）更换状态操作示意图：
-
+![图片](https://github.com/apache/incubator-seata/assets/1527893/0387d483-97a9-4684-9474-844a11cb7c97)
 
 
 > 注意：定时任务跳过该分⽀事务为 `PhaseTwo_STOP_Retryable` 的状态即可
