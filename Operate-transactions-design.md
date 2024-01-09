@@ -99,15 +99,16 @@ Seata存在四种模式：AT、TCC、XA、SAGA，和三种重要数据：全局�
 ### 2）分支事务操作分析：
 
 - 大部分分支事务状态并没有持久化（包括也没在内存中改变），内存中会变化的都会持久化：
-  - AT ：Registered，PhaseOne_Done和PhaseOne_Failed会持久化
-  - TCC ：Registered持久化
-  - XA ：Registered，PhaseOne_Failed才会持久化
-  - SAGA ：Registered，PhaseOne_Failed，PhaseTwo_Committed，PhaseTwo_Rollbacked，PhaseTwo_RollbackFailed_Retryable，PhaseOne_Failed（Saga模式并不能删除分支事务，因为Saga需要按顺序回滚）
+  - AT：Registered，PhaseOne_Done和PhaseOne_Failed会持久化
+  - TCC：Registered持久化
+  - XA：Registered，PhaseOne_Failed才会持久化
+  - SAGA：Registered，PhaseOne_Failed，PhaseTwo_Committed，PhaseTwo_Rollbacked，PhaseTwo_RollbackFailed_Retryable，PhaseOne_Failed（Saga模式并不能删除分支事务，因为Saga需要按顺序回滚）
 
 - 删除分支事务：
   - PhaseOne_Done 不允许删除，因为可能二阶段需要回滚，删除可能会造成全局事务提交/回滚不一致
   - 条件与做法：
-    - 条件：分支状态为 PhaseOne_Failed 删除分支事务，做法：移除分支即可，不需要branchRollback回滚事务，因为没有执行成功
+    - 条件：分支状态为 PhaseOne_Failed 删除分支事务；
+      做法：移除分支即可，不需要branchRollback回滚事务，因为没有执行成功
     - 条件：其全局事务对应重试的状态（定时任务重试）允许删除，不需要调用branchRollback回滚（由用户手动处理）
 
 - 暂时跳过失败重试：
