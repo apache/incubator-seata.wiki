@@ -10,11 +10,13 @@ RollbackRetryTimeout
 
 下⽂的重试，失败状态指上述这些状态
 
+## 1. 释放全局锁：
+![图片](https://github.com/apache/incubator-seata/assets/1527893/f222c21c-d0a5-4577-8565-79a2d95b0e88)
+
 
 ## 2. 全局事务操作功能设计：
 
 ### 2.1）删除全局事务：
-![图片](https://github.com/apache/incubator-seata/assets/1527893/f222c21c-d0a5-4577-8565-79a2d95b0e88)
 
 ### 2.2）停⽌提交/回滚重试：
 ![图片](https://github.com/apache/incubator-seata/assets/1527893/3f6a2477-41d8-4d6e-a5f0-270e80acaa2a)
