@@ -8,7 +8,7 @@ GlobalStatus.RollbackRetrying, GlobalStatus.Rollbacking
 RollbackRetryTimeout
 - 其他：Begin，AsyncCommitting，Committed，Rollbacked，Finished
 
-下⽂的重试，失败状态指上述这些状态
+下⽂的 **重试** ，**失败** 状态指上述这些状态
 
 ## 1. 释放全局锁：
 ![图片](https://github.com/apache/incubator-seata/assets/1527893/deb8168a-3185-4c38-baca-46d69dab973a)
