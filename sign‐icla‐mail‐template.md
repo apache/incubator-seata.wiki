@@ -1,6 +1,9 @@
 Subject: Sign the Apache ICLA for Apache Seata (incubating)   
-Dear XXX,    
-I hope this email finds you well. We are delighted to inform you that Seata has been generously donated to the Apache Software Foundation (ASF). This marks a significant milestone that could not have been achieved without your valuable contributions and dedication to the Seata community. We would like to take this opportunity to express our sincerest gratitude for your past and ongoing support.   
+
+Dear Seata contributor,    
+
+We are pleased to inform you that Seata has now entered the ASF Incubator. This marks an important milestone for the Seata community, and this would not have been possible without everyone's continuous contributions to the community. On this occasion, we would like to express our deepest gratitude for your past and ongoing support.
+ 
 As we enter into the ASF incubator, a more open and collaborative community governance model, we kindly request all contributors to sign the Apache Individual Contributor License Agreement (ICLA). The ICLA is a necessary step to legally protect both you, as a contributor, and the ASF, ensuring that the intellectual property is clear and properly managed.    
 Signing the ICLA is a straightforward process:   
 
@@ -22,8 +25,11 @@ Min Ji
 
 ### 中文版
 主题：为Apache Seata（孵化中）签署 Apache ICLA   
-XXX，   
-   我们很高兴地通知大家，Seata已经捐赠给了Apache软件基金会（ASF），目前处于Apache 孵化器中。这标志着Seata社区达到了一个重要的里程碑，而这一成就是在没有您们宝贵的贡献和对Seata社区的奉献是无法实现的。借此机会，我们想要表达我们对您过去及持续支持的最深的感激之情。    
+
+Dear Seata contributor,  
+     
+   我们很高兴地通知大家，Seata目前已进入ASF 孵化器中。这标志着Seata社区达到了一个重要的里程碑，这离不开过去大家对社区的持续贡献。借此机会，我们想要表达我们对您过去及持续支持的感激之情。 
+   
    随着我们向ASF的一个更开放和协作的社区治理模型过渡，我们恳请所有贡献者签署Apache个人贡献者许可协议（ICLA）。ICLA是一个必须的步骤，它能够从法律上保护您作为贡献者以及ASF，确保知识产权是清晰并且得到妥善管理的。   
 签署ICLA是一个简单的过程：   
 
