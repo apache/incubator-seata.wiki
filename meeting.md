@@ -17,3 +17,5 @@
 [Seata Operator ‐ November 28th, 2023.](https://github.com/seata/seata/wiki/20231128)
 
 [Seata Go Saga ‐ December 13th, 2023.](https://github.com/seata/seata/wiki/20231213)
+
+[Seata Go Weekly Meeting ‐ 2022~2023](https://transaction.yuque.com/lq4znd/nv8pin)
