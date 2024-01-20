@@ -37,3 +37,6 @@ NamingServer support:
 Operate transactions on the console:
 - [survey](https://github.com/apache/incubator-seata/wiki/Operate-transactions-survey)
 - [design](https://github.com/apache/incubator-seata/wiki/Operate-transactions-design)
+
+Seata-go datasource proxy
+- [design](https://github.com/apache/incubator-seata/wiki/Seate%E2%80%90go-data-source-proxy-design)
