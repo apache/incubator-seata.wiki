@@ -1,3 +1,4 @@
+- [Home](https://github.com/seata/seata/wiki)
 - [Design](https://github.com/seata/seata/wiki/Design)
 - [Biweekly meeting](https://github.com/apache/incubator-seata/wiki/Meeting#user-content-biweekly-meeting)
   - [20240203 (new)](https://github.com/seata/seata/wiki/20240203)
