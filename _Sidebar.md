@@ -10,7 +10,7 @@
   - [20231209](https://github.com/seata/seata/wiki/20231209)
   - [20231125](https://github.com/seata/seata/wiki/20231125)
   - [Meeting Videos](https://github.com/seata/seata/wiki/Meeting-Videos)
-- [Ad-hoc meeting](https://github.com/seata/seata/wiki/Meeting)
+- [Ad-hoc meeting](https://github.com/seata/seata/wiki/Meeting#user-content-ad-hoc-meeting)
   - [Seata Operator - 20231128](https://github.com/seata/seata/wiki/20231128)
   - [Seata Go Saga ‐ 20231213](https://github.com/seata/seata/wiki/20231213)
   - [Seata Go Weekly Meeting ‐ 2022~2023](https://transaction.yuque.com/lq4znd/nv8pin)
