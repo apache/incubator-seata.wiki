@@ -2,7 +2,7 @@
 - [Design](https://github.com/seata/seata/wiki/Design)
 - [Test](https://github.com/seata/seata/wiki/Test)
 - [Ops](https://github.com/seata/seata/wiki/Ops)
-- [Biweekly meeting](https://github.com/seata/seata/wiki/Meeting)
+- [Biweekly meeting](https://github.com/seata/seata/wiki/Meeting#user-content-biweekly-meeting)
   - [20240203](https://github.com/seata/seata/wiki/20240203)
   - [20240120](https://github.com/seata/seata/wiki/20240120)
   - [20240106](https://github.com/seata/seata/wiki/20240106)
