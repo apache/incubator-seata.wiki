@@ -1,5 +1,6 @@
 ## Biweekly meeting
 
+- [Biweekly meeting - February 3th, 2024.](https://github.com/seata/seata/wiki/20240203)
 - [Biweekly meeting - January 20th, 2024.](https://github.com/seata/seata/wiki/20240120)
 - [Biweekly meeting - January 6th, 2024.](https://github.com/seata/seata/wiki/20240106)
 - [Biweekly meeting - December 23th, 2023.](https://github.com/seata/seata/wiki/20231223)
