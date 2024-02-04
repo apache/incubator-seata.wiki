@@ -1,7 +1,10 @@
 - [Home](https://github.com/apache/incubator-seata/wiki)
+- [Quick Start](https://seata.apache.org/docs/user/quickstart/)
+- [API Guide](https://seata.apache.org/docs/user/api/)
+- Support Modes:
+  - [AT Mode](https://github.com/apache/incubator-seata/wiki/AT-Mode)
+  - [XA Mode](https://)
 - [Design](https://github.com/apache/incubator-seata/wiki/Design)
-- [API Guide](https://seata.apache.org/zh-cn/docs/user/api/)
-- [AT Mode](https://github.com/apache/incubator-seata/wiki/AT-Mode)
 - [Biweekly meeting](https://github.com/apache/incubator-seata/wiki/Meeting#user-content-biweekly-meeting)
   - [**20240203 (new)**](https://github.com/apache/incubator-seata/wiki/20240203)
   - [20240120](https://github.com/apache/incubator-seata/wiki/20240120)
