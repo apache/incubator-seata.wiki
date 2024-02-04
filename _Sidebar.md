@@ -1,7 +1,7 @@
 - [Home](https://github.com/apache/incubator-seata/wiki)
 - [Design](https://github.com/apache/incubator-seata/wiki/Design)
 - [Biweekly meeting](https://github.com/apache/incubator-seata/wiki/Meeting#user-content-biweekly-meeting)
-  - [20240203 (new)](https://github.com/apache/incubator-seata/wiki/20240203)
+  - [20240203](https://github.com/apache/incubator-seata/wiki/20240203)、[EN](https://github.com/apache/incubator-seata/wiki/20240203%E2%80%90EN)
   - [20240120](https://github.com/apache/incubator-seata/wiki/20240120)
   - [20240106](https://github.com/apache/incubator-seata/wiki/20240106)
   - [20231223](https://github.com/apache/incubator-seata/wiki/20231223)
