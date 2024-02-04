@@ -4,8 +4,8 @@
 - Support Modes:
   - [AT](https://seata.apache.org/docs/user/mode/at)
   - [TCC](https://seata.apache.org/docs/user/mode/tcc)
-  - [XA](https://seata.apache.org/docs/user/mode/xa)
   - [SAGA](https://seata.apache.org/docs/user/mode/saga)
+  - [XA](https://seata.apache.org/docs/user/mode/xa)
 - [Design](https://github.com/apache/incubator-seata/wiki/Design)
 - [Biweekly meeting](https://github.com/apache/incubator-seata/wiki/Meeting#user-content-biweekly-meeting)
   - [**20240203 (new)**](https://github.com/apache/incubator-seata/wiki/20240203)
