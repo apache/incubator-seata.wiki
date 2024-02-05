@@ -1,5 +1,6 @@
 - [Home](/apache/incubator-seata/wiki)
 - [Quick Start](/apache/incubator-seata/wiki/Quick-Start)
+- [Configurations](/apache/incubator-seata/wiki/configurations)
 - [Support Modes](https://seata.apache.org/docs/user/mode/at):
   - [AT](https://seata.apache.org/docs/user/mode/at)
   - [TCC](https://seata.apache.org/docs/user/mode/tcc)
