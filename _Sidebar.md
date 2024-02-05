@@ -6,6 +6,7 @@
   - [TCC](https://seata.apache.org/docs/user/mode/tcc)
   - [SAGA](https://seata.apache.org/docs/user/mode/saga)
   - [XA](https://seata.apache.org/docs/user/mode/xa)
+- [Config & Service Discovery](https://github.com/apache/incubator-seata/wiki/Config-&-Service-Discovery)
 - [API Guide](/apache/incubator-seata/wiki/API-Guide)
 
 ---
