@@ -1,4 +1,4 @@
-This article has been moved to https://seata.apache.org/zh-cn/docs/user/api/
+This article has been moved to https://seata.apache.org/docs/user/api/
 
 
 
