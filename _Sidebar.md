@@ -10,6 +10,7 @@
   - [Config & Service Discovery](/apache/incubator-seata/wiki/Config-&-Service-Discovery)
   - [API Guide](/apache/incubator-seata/wiki/API-Guide)
 - [**Ops Guide**](/apache/incubator-seata/wiki/Ops-Guide)
+- [**FAQ**](https://seata.apache.org/docs/overview/faq/)
 - [**Design**](/apache/incubator-seata/wiki/Design)
 - [**Meeting**](/apache/incubator-seata/wiki/Meeting)
   - [Biweekly meeting](/apache/incubator-seata/wiki/Meeting#user-content-biweekly-meeting)
