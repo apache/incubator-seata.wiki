@@ -1,1 +1,1 @@
-This Article has been moved to http://seata.io/en-us/docs/user/quickstart.html
+This Article has been moved to https://seata.apache.org/docs/user/quickstart/
