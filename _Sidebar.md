@@ -1,5 +1,5 @@
 - [Home](https://github.com/apache/incubator-seata/wiki)
-- [Quick Start](https://seata.apache.org/docs/user/quickstart/)
+- [Quick Start](https://github.com/apache/incubator-seata/wiki/Quick-Start)
 - [API Guide](https://seata.apache.org/docs/user/api/)
 - Support Modes:
   - [AT](https://seata.apache.org/docs/user/mode/at)
