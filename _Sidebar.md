@@ -9,6 +9,7 @@
     - [XA](https://seata.apache.org/docs/user/mode/xa)
   - [Config & Service Discovery](https://github.com/apache/incubator-seata/wiki/Config-&-Service-Discovery)
   - [API Guide](/apache/incubator-seata/wiki/API-Guide)
+- [**Ops Guide**](/apache/incubator-seata/wiki/Ops-Guide)
 - [**Design**](/apache/incubator-seata/wiki/Design)
 - [**Meeting**](/apache/incubator-seata/wiki/Meeting)
   - [Biweekly meeting](/apache/incubator-seata/wiki/Meeting#user-content-biweekly-meeting)
