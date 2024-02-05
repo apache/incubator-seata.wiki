@@ -1,7 +1,7 @@
 - [Home](/apache/incubator-seata/wiki)
 - [Quick Start](/apache/incubator-seata/wiki/Quick-Start)
-- [API Guide](/apache/incubator-seata/wiki/API-Guide)
-- Support Modes:
+- [API Guide](https://seata.apache.org/docs/user/api/)
+- [Support Modes](https://seata.apache.org/docs/user/mode/at):
   - [AT](https://seata.apache.org/docs/user/mode/at)
   - [TCC](https://seata.apache.org/docs/user/mode/tcc)
   - [SAGA](https://seata.apache.org/docs/user/mode/saga)
