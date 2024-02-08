@@ -2,7 +2,7 @@
 - [**User Doc**](/apache/incubator-seata/wiki/Quick-Start)
   - [Quick Start](/apache/incubator-seata/wiki/Quick-Start)
   - [Configurations](/apache/incubator-seata/wiki/configurations)
-  - [Support Modes](https://seata.apache.org/docs/user/mode/at/):
+  - [Support Modes](https://seata.apache.org/docs/user/mode/at/)
     - [AT](https://seata.apache.org/docs/user/mode/at/)
     - [TCC](https://seata.apache.org/docs/user/mode/tcc/)
     - [SAGA](https://seata.apache.org/docs/user/mode/saga/)
