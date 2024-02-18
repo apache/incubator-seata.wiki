@@ -11,3 +11,4 @@
 |seata-go saga设计分享|20231223|https://seata-io.oss-cn-hangzhou.aliyuncs.com/seata/meeting/20231223-seata_saga_go_video.mp4|
 |seata-java package迁移org.apache.seata讨论|20240105|https://seata-io.oss-cn-hangzhou.aliyuncs.com/seata/meeting/API%20%E8%BF%81%E7%A7%BB%E8%8C%83%E5%9B%B4%E8%AE%A8%E8%AE%BA.mp4|
 |seata社区双周会|20240106|https://seata-io.oss-cn-hangzhou.aliyuncs.com/seata/meeting/Seata%E7%A4%BE%E5%8C%BA%E5%8F%8C%E5%91%A8%E4%BC%9A-20240106.mp4|
+|SAGA模式去spring评审|20240116|https://seata-io.oss-cn-hangzhou.aliyuncs.com/seata/meeting/20240116-200020_%E4%BA%A6%E5%A4%8F%E4%B8%80%E4%B8%8B_SAGA%E6%A8%A1%E5%BC%8F%E5%8E%BBspring%E8%AF%84%E5%AE%A1_video.mp4|
