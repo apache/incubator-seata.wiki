@@ -13,3 +13,4 @@
 |seata社区双周会|20240106|https://seata-io.oss-cn-hangzhou.aliyuncs.com/seata/meeting/Seata%E7%A4%BE%E5%8C%BA%E5%8F%8C%E5%91%A8%E4%BC%9A-20240106.mp4|
 |SAGA模式去spring评审|20240116|https://seata-io.oss-cn-hangzhou.aliyuncs.com/seata/meeting/20240116-200020_%E4%BA%A6%E5%A4%8F%E4%B8%80%E4%B8%8B_SAGA%E6%A8%A1%E5%BC%8F%E5%8E%BBspring%E8%AF%84%E5%AE%A1_video.mp4|
 |seata20240302社区双周会|20240302|https://seata-io.oss-cn-hangzhou.aliyuncs.com/seata/meeting/%20Apache%20Seata%28incubating%29%20%E7%A4%BE%E5%8C%BA%E5%8F%8C%E5%91%A8%E4%BC%9A-20240303.mp4|
+|seata20240316社区双周会|20240316|https://seata-io.oss-cn-hangzhou.aliyuncs.com/seata/meeting/%20Apache%20Seata%28incubating%29%20%E7%A4%BE%E5%8C%BA%E5%8F%8C%E5%91%A8%E4%BC%9A-20240316.mp4|
