@@ -1,7 +1,7 @@
 # 协议设计
 ## HTTP2
-### Header:  id, compressor,  messageType, headMap
-### Body: 具体的Request/Response, 可以通过proto文件进行序列化/反序列化
+Header:  id, compressor,  messageType, headMap
+Body: 具体的Request/Response, 可以通过proto文件进行序列化/反序列化
 使用http2的请求，固定使用protobuf进行序列化/反序列化。因此针对不同类型的消息, 序列化/反序列化需要用到proto文件, 这里可以复用seata-serializer-prtoobuf模块定义好的proto文件以及相关的PbConvertor
 ![image](https://github.com/apache/incubator-seata/assets/19943636/19ea15a1-24e5-4b40-9922-d5a222ee4b33)
 
