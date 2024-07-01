@@ -40,3 +40,7 @@ Operate transactions on the console:
 
 Seata-go datasource proxy
 - [design](https://github.com/apache/incubator-seata/wiki/Seate%E2%80%90go-data-source-proxy-design)
+
+Seata http2(grpc) protocol support
+- [design](https://github.com/apache/incubator-seata/wiki/seata%E2%80%90http2(grpc)%E2%80%90protocol%E2%80%90support)
+
