@@ -1,0 +1,1 @@
+Serialization‐Performance‐Report: https://github.com/apache/incubator-seata/wiki/Serialization%E2%80%90Performance%E2%80%90Report
