@@ -14,6 +14,7 @@
 - [**Design**](/apache/incubator-seata/wiki/Design)
 - [**Meeting:**](/apache/incubator-seata/wiki/Meeting)
   - [**Biweekly meeting:**](/apache/incubator-seata/wiki/Meeting#user-content-biweekly-meeting)
+    - [20241130](/apache/incubator-seata/wiki/20241130)
     - [20240921](/apache/incubator-seata/wiki/20240921)
     - [20240907](/apache/incubator-seata/wiki/20240907)
     - [20240817](/apache/incubator-seata/wiki/20240817)
