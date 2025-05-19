@@ -1,5 +1,5 @@
 ## Biweekly meeting
-- [Biweekly meeting - May 17, 2025](https://github.com/apache/incubator-seata/wiki/Biweekly-meeting-%E2%80%90-May-17,-2025)
+- [Biweekly meeting - May 17, 2025](https://github.com/apache/incubator-seata/wiki/20250517)
 - [Biweekly meeting - April 26, 2025](https://github.com/apache/incubator-seata/wiki/20250426)
 - [Biweekly meeting - March 22, 2025](https://github.com/apache/incubator-seata/wiki/20250322)
 - [Biweekly meeting - March 8, 2025](https://github.com/apache/incubator-seata/wiki/20250308)
